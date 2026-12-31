@@ -1,0 +1,209 @@
+[INFO] MySQL server on localhost:3306 not reachable. Falling back to local SQLite DB (sqlite:///F:/6 SEM PROJECT/EcoTrace/backend/ecotrace.db) for development.
+==================================================
+  Starting EcoTrace Backend Server on 0.0.0.0:5000
+  API endpoint: http://localhost:5000/api/v1/health
+==================================================
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.107:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 107-752-397
+127.0.0.1 - - [16/Dec/2026 15:38:48] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:38:48] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:38:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:38:57] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [16/Dec/2026 15:39:23] "POST /api/v1/auth/register HTTP/1.1" 409 -
+127.0.0.1 - - [16/Dec/2026 15:39:30] "POST /api/v1/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 15:39:33] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:39:33] "GET /api/v1/reports/categories HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:39:33] "GET /api/v1/reports/categories HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:39:34] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:39:34] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:49] "POST /api/v1/auth/login HTTP/1.1" 200 -
+http://localhost:5174 is not an accepted origin. (further occurrences of this error will be logged with level INFO)
+127.0.0.1 - - [16/Dec/2026 15:40:50] "GET /socket.io/?EIO=4&transport=polling&t=yzm55v6r HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:40:50] "GET /socket.io/?EIO=4&transport=polling&t=yzm562mk HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:40:50] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:50] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:50] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:50] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/overview HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/trends?interval=day HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/categories HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/status HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/trends?interval=day HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/categories HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/status HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/activity?limit=8 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/overview HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/reports?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/dashboard/activity?limit=8 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:52] "GET /api/v1/admin/reports?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:56] "GET /socket.io/?EIO=4&transport=polling&t=yzqotq1b HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:40:56] "GET /socket.io/?EIO=4&transport=polling&t=yzqot2uq HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:40:56] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:56] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:40:58] "GET /socket.io/?EIO=4&transport=polling&t=yzsc7y96 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:00] "GET /socket.io/?EIO=4&transport=polling&t=yzucqezb HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:02] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:05] "GET /socket.io/?EIO=4&transport=polling&t=yzy83hgb HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:09] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:10] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:10] "GET /socket.io/?EIO=4&transport=polling&t=z023fdlp HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /api/v1/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /api/v1/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /socket.io/?EIO=4&transport=polling&t=z0hime4f HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /socket.io/?EIO=4&transport=polling&t=z0hinumd HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:30] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:32] "GET /socket.io/?EIO=4&transport=polling&t=z0im9ec6 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:36] "GET /socket.io/?EIO=4&transport=polling&t=z0lx2y9e HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:41] "GET /socket.io/?EIO=4&transport=polling&t=z0psfa7z HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:46] "GET /socket.io/?EIO=4&transport=polling&t=z0tnuycp HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:50] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:41:51] "GET /socket.io/?EIO=4&transport=polling&t=z0xj5nm8 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:41:56] "GET /socket.io/?EIO=4&transport=polling&t=z11ecsol HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:42:01] "GET /socket.io/?EIO=4&transport=polling&t=z159gqg6 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:42:06] "GET /socket.io/?EIO=4&transport=polling&t=z194htbu HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:42:10] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:42:11] "GET /socket.io/?EIO=4&transport=polling&t=z1czrb0m HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:42:16] "GET /socket.io/?EIO=4&transport=polling&t=z1guxkof HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:42:30] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:42:50] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /api/v1/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /api/v1/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /socket.io/?EIO=4&transport=polling&t=z2ug0zub HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /socket.io/?EIO=4&transport=polling&t=z2ug1lpl HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:20] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:23] "GET /socket.io/?EIO=4&transport=polling&t=z2w68lej HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:43:27] "GET /socket.io/?EIO=4&transport=polling&t=z2z9cuek HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:43:33] "GET /socket.io/?EIO=4&transport=polling&t=z33vxqut HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:43:39] "GET /socket.io/?EIO=4&transport=polling&t=z38in1hn HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:43:41] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:43:45] "GET /socket.io/?EIO=4&transport=polling&t=z3d5gwot HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:43:51] "GET /socket.io/?EIO=4&transport=polling&t=z3hrzdtf HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:43:57] "GET /socket.io/?EIO=4&transport=polling&t=z3mewwh5 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:44:01] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:44:03] "GET /socket.io/?EIO=4&transport=polling&t=z3r19umr HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:44:09] "GET /socket.io/?EIO=4&transport=polling&t=z3vo0gy8 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:44:15] "GET /socket.io/?EIO=4&transport=polling&t=z40aqo2s HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:44:21] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:44:41] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:45:01] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:45:21] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:45:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:46:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:47:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:48:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:49:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:50:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:46] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /api/v1/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /api/v1/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /socket.io/?EIO=4&transport=polling&t=zdprsg46 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /socket.io/?EIO=4&transport=polling&t=zdprujz3 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:48] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:49] "GET /socket.io/?EIO=4&transport=polling&t=zdqtcck6 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:51:51] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:51:52] "GET /socket.io/?EIO=4&transport=polling&t=zdt7z01h HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:51:57] "GET /socket.io/?EIO=4&transport=polling&t=zdws9p9o HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:52:03] "GET /socket.io/?EIO=4&transport=polling&t=ze1elciq HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:52:08] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:52:09] "GET /socket.io/?EIO=4&transport=polling&t=ze61722b HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:52:15] "GET /socket.io/?EIO=4&transport=polling&t=zeanslwd HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:52:20] "GET /socket.io/?EIO=4&transport=polling&t=zeej6ni0 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:52:26] "GET /socket.io/?EIO=4&transport=polling&t=zej5r1mv HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:52:28] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:52:32] "GET /socket.io/?EIO=4&transport=polling&t=zensebjx HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:52:38] "GET /socket.io/?EIO=4&transport=polling&t=zesewj9l HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 15:52:48] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:53:08] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:53:28] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:53:48] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:54:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:55:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:56:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:57:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:58:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 15:59:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:00:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:01:37] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:01:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:02:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:03:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:04:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:05:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:06:29] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:06:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:07:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /api/v1/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /api/v1/auth/me HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /socket.io/?EIO=4&transport=polling&t=zypoqgfd HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /socket.io/?EIO=4&transport=polling&t=zypor005 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:07] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:09] "GET /socket.io/?EIO=4&transport=polling&t=zyqvy30y HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:08:24] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:24] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:54] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:54] "GET /socket.io/?EIO=4&transport=polling&t=zzq4hysi HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:08:54] "GET /socket.io/?EIO=4&transport=polling&t=zzq4ixpo HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:08:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:55] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:55] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:55] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:08:56] "GET /socket.io/?EIO=4&transport=polling&t=zzrjk9wq HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:08:59] "GET /socket.io/?EIO=4&transport=polling&t=zztynn08 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:00] "GET /api/v1/admin/fleet/live HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:09:04] "GET /socket.io/?EIO=4&transport=polling&t=zzxu257r HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:09] "GET /socket.io/?EIO=4&transport=polling&t=001p44t6 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:14] "GET /socket.io/?EIO=4&transport=polling&t=005khc19 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:15] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:09:20] "GET /socket.io/?EIO=4&transport=polling&t=009fsr47 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:25] "GET /socket.io/?EIO=4&transport=polling&t=00db1ovc HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:30] "GET /socket.io/?EIO=4&transport=polling&t=00h656vl HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:34] "GET /api/v1/notifications/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:09:35] "GET /socket.io/?EIO=4&transport=polling&t=00l1f6b5 HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:40] "GET /socket.io/?EIO=4&transport=polling&t=00owmmwe HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 16:09:51] "GET /api/v1/admin/vehicles?search=&per_page=100 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:09:51] "GET /api/v1/admin/vehicles?search=&per_page=100 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:12:40] "GET /api/tasks HTTP/1.1" 404 -
+127.0.0.1 - - [16/Dec/2026 16:12:42] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:12:48] "POST /auth/login HTTP/1.1" 404 -
+ * Detected change in 'F:\\6 SEM PROJECT\\EcoTrace\\backend\\app\\config.py', reloading
+[INFO] MySQL server on localhost:3306 not reachable. Falling back to local SQLite DB (sqlite:///F:/6 SEM PROJECT/EcoTrace/backend/ecotrace.db) for development.
+==================================================
+  Starting EcoTrace Backend Server on 0.0.0.0:5000
+  API endpoint: http://localhost:5000/api/v1/health
+==================================================
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 107-752-397
+127.0.0.1 - - [16/Dec/2026 16:48:25] "GET /api/v1/auth/me HTTP/1.1" 401 -
+127.0.0.1 - - [16/Dec/2026 16:48:25] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:48:25] "GET /api/v1/auth/me HTTP/1.1" 401 -
+127.0.0.1 - - [16/Dec/2026 16:48:25] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 16:48:29] "POST /api/v1/auth/login HTTP/1.1" 401 -

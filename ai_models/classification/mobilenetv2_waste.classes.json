@@ -1,0 +1,36 @@
+{
+  "class_order": [
+    "Paper",
+    "Glass",
+    "Metal",
+    "Plastic",
+    "Other"
+  ],
+  "source_to_ecotrace": {
+    "cardboard": "Paper",
+    "paper": "Paper",
+    "glass": "Glass",
+    "metal": "Metal",
+    "plastic": "Plastic",
+    "trash": "Other"
+  },
+  "unsupported_ecotrace_categories": [
+    "Organic",
+    "E-Waste",
+    "Construction Waste",
+    "Mixed Waste"
+  ],
+  "dataset_source": "https://github.com/garythung/trashnet",
+  "dataset_citation": "Gary Thung and Mindy Yang, TrashNet (2017), MIT-licensed repository and dataset.",
+  "image_size": [
+    224,
+    224
+  ],
+  "preprocessing": "RGB, resize to 224x224, float32 pixels scaled to [-1, 1]",
+  "split_counts": {
+    "train": 1768,
+    "validation": 379,
+    "test": 380
+  },
+  "seed": 42
+}

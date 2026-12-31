@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+backend/env/
+venv/
+.env
+.env.*
+!.env.example
+uploads/*
+!uploads/.gitkeep
+*.db
+*.sqlite3
+.pytest_cache/
+.pytest_tmp/
+*.apk
+
+# Node / Web
+web/node_modules/
+node_modules/
+web/dist/
+web/.env.local
+web/playwright-report/
+web/test-results/
+.DS_Store
+
+# Android
+android/EcoTraceApp/.gradle/
+.gradle/
+android/EcoTraceApp/build/
+android/EcoTraceApp/*/build/
+android/EcoTraceApp/local.properties
+android/EcoTraceApp/.idea/
+android/EcoTraceApp/.kotlin/
+*.iml
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

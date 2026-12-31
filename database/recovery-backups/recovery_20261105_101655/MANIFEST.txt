@@ -1,0 +1,15 @@
+Backup created: 2026-11-05T10:16:55
+MariaDB server: Dalvi:3306 10.4.32-MariaDB
+Database: ecotrace_db
+MariaDB tables and row counts: [('alembic_version', 1)]
+File SHA-256:
+  backend\ecotrace.db: 23298eb281bc442f10961cdac476d4587eb7b9cc5867e5042accb3bc3cc5deda
+  ecotrace.db: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  migrations\alembic.ini: 4a36049892b3cfa2bc41fb995ad2c900959c08a39d45b7d486c565a60bfca1c9
+  migrations\env.py: 89b2b586c74eb0e0735cd536c90a002336bb7ff105cda5525b038dfcd4a93734
+  migrations\README: 24bd0dae33abb1c3dc2a0466421d51de196fd7fae8843a2dd13be999d336ec99
+  migrations\script.py.mako: f3fc6003e826fce85e8673bb0a22228d68279b4d1996ccc41ed207ac0605265d
+  migrations\versions\20261104_01_duplicate_report_detection.py: c6d42623b3a43b5895e6b53b2d3441f73432a820796b254a5bb14d16f70ff7f3
+  migrations\versions\20261104_02_admin_report_management.py: b808a3a4cefa72d5f7af725f52645dfdfe723e24ca63c8c1a1e1888d67298acb
+  migrations\versions\20261104_03_phase6_operations.py: 96c5782b94ff54ad72a3890228a6b83ab00f663348b434344999d49a5f68c97d
+  database/ecotrace_db.sql: c4299344bce6bd77609aeaccd4804aef7b5ca0cb89d078d9c6cfe39f631cb0be
